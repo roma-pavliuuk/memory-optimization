@@ -1,6 +1,6 @@
 1. Використання HashMap для автоматичного зберігання тільки унікальних ключів
 2. Використати Collectors.groupingBy() замість ручного підрахунку Collectors.groupingBy(word -> word, Collectors.counting()) замість filter().count()
-3. Використати Map.merge() для підрахунку частоти map.merge(word, 1, Integer::sum) замість getOrDefault(word, 0) + 1
+3. Використати Map.merge() для підрахунку частоти map.merge(word, 1, Integer::sum)
 4. Видалити new ArrayList<>(Arrays.asList(words))
 5. Видалити проміжний список wordsList, створення результату з Map.Entry
 6. Видалити проміжну змінну result, один stream без збереження в змінну
